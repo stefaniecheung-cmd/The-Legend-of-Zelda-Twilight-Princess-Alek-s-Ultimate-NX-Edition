@@ -4,8 +4,8 @@
 |---|---|
 | 上游 | [Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition](https://github.com/Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition) `main`，基线版本 **1.1.6**（合并上游 tag `v1.1.6`） |
 | 发布 tag | `v1.1.6-cn`（annotated tag，指向发布时的 `main`） |
-| 产物 | `dusklight-1.1.6-cn.nro` |
-| SHA256 | 见 Release 资产旁 `.sha256` 文件 |
+| 产物 | `dusklight-1.1.6-cn.nro`，108,146,313 字节（103.2 MiB） |
+| SHA256 | `cae0e82bed960c647f6bd89f8944edfda6a8a07809b69153958ea2dac7d3d862`（见 Release 资产旁 `.sha256` 文件） |
 | 构建 | GitHub Actions `build-switch.yml` run `47640393275`，head `04cdbec1` |
 
 > 这是上游的个人汉化分支，不是官方版本。只汉化**移植层界面**，游戏内剧情对话、道具名等原版游戏资源不在范围内。
