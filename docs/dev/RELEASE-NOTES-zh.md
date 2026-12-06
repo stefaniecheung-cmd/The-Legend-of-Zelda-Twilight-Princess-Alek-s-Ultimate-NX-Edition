@@ -6,7 +6,7 @@
 | 发布 tag | `v1.1.6-cn`（annotated tag，指向发布时的 `main`） |
 | 产物 | `dusklight-1.1.6-cn.nro` |
 | SHA256 | 见 Release 资产旁 `.sha256` 文件 |
-| 构建 | GitHub Actions `build-switch.yml` run `47639756653`，head `df5e7c2f` |
+| 构建 | GitHub Actions `build-switch.yml` run `47640393275`，head `04cdbec1` |
 
 > 这是上游的个人汉化分支，不是官方版本。只汉化**移植层界面**，游戏内剧情对话、道具名等原版游戏资源不在范围内。
 
