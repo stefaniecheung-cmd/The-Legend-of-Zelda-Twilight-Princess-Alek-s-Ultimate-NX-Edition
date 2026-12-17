@@ -49,7 +49,7 @@ python tools/extract-ui-strings.py
 
 源码里新增 `[TOKEN]` 时，把它连同英文原文加进 `tokens.json` 即可；`tools/check_i18n_tokens.py` 会核对源码里的 token 是否都有词条。v1.1.1-cn 发布时这 233 个 token 没进词典，界面会直接显示 `[XXX]`，v1.1.3-cn 已修复，v1.1.4/1.1.5/1.1.6 沿用。
 
-### 词表数字怎么读（v1.1.6-cn）
+### 词表数字怎么读（v1.2.0-cn）
 
 | 口径 | 数量 |
 |---|---|
@@ -122,7 +122,7 @@ python ci/patches/aurora-translate-callback.py extern/aurora   # 第二遍应该
 版本号不在源码里写死，由 configure 参数决定，见 `.github/workflows/build-switch.yml` 的 Configure 步：
 
 ```bash
--DDUSK_APP_VERSION_OVERRIDE=v1.1.6-cn
+-DDUSK_APP_VERSION_OVERRIDE=v1.2.0-cn
 ```
 
 上游出 1.2.0 就改成 `v1.2.0-cn`。规则在 `cmake/DuskAppVersion.cmake`：必须是 `vX.Y.Z` 或 `vX.Y.Z-后缀`，后缀只允许字母数字和点。菜单显示 `v1.2.0-cn`，NACP 显示 `1.2.0-cn`（上限 15 字符），数字版本 `1.2.0.0`。
@@ -159,5 +159,5 @@ CI 在 `.github/workflows/build-switch.yml`。push 到 `main` 且改动命中 `s
 | `6ad63b2` | 回收 233 条 `[TOKEN]` 词条（v1.1.1-cn 回归修复）、补译 6 条、抽取工具 `\xNN` 修复、版本号 `v1.1.3-cn` |
 | 发布 | tag `v1.1.3-cn`，Release 附 `dusklight-1.1.3-cn.nro` 与更新摘要 |
 | `697f894a` / `c382e1c2` | 合并上游 v1.1.4 + v1.1.5 / v1.1.6 的模组兼容修复（无 i18n 文件改动） |
-| `7c8bb916` / `df5e7c2f` | 版本号与 CI artifact 标注推进到 `v1.1.6-cn` |
-| 发布 | tag `v1.1.6-cn`，Release 附 `dusklight-1.1.6-cn.nro` 与更新摘要 |
+| `7c8bb916` / `df5e7c2f` | 版本号与 CI artifact 标注推进到 `v1.2.0-cn` |
+| 发布 | tag `v1.2.0-cn`，Release 附 `dusklight-1.1.6-cn.nro` 与更新摘要 |
